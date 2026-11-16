@@ -23,6 +23,8 @@ https://epoch.ai
 
 https://llm2014.github.io/llm_benchmark
 
+https://frontierharness.org/live/
+
 [套餐性价比](https://real-api-pricing.vercel.app/#lang=zh)
 
 个人经验（预算充足的无视）：大部分情况优先选择性价比模型，解决不了的上主力模型，再解决不了的尝试天花板；特殊场景使用本地部署的模型。
@@ -41,6 +43,9 @@ https://llm2014.github.io/llm_benchmark
 {{< /timeline-item >}}
 {{< timeline-item date="2026-11-07" >}}
 新增主力模型 **Gemini 4 Argon**、Kimi-K3.1 Pro。
+{{< /timeline-item >}}
+{{< timeline-item date="2026-11-15" >}}
+新增模型 Gemini 4 Carbon、Gemini 4 Hydrogen。
 {{< /timeline-item >}}
 {{< /timeline >}}
 
@@ -69,7 +74,7 @@ GPT-6 系列评价很差，基本被 Opus 5.5 按着打；目前也就 GPT-6 Ast
 
 得益于模型的越来越聪明（起码是编程方向），普通的模型搭配任意的 Harness 就可以处理大部分的任务，如果不是特别复杂的任务，到这一层基本都能处理。
 
-K3.1 能力其实挺不错的，可惜价格不美丽。最近出的 Gemini 4 Argon 也非常不错
+K3.1 能力其实挺不错的，可惜价格不美丽。最近出的 Gemini 4 Argon 旗舰也非常不错，还有 Carbon 在某些安全场景下（Cybersecurity）可能更有用。
 
 ## 编程性价比
 
@@ -78,7 +83,8 @@ K3.1 能力其实挺不错的，可惜价格不美丽。最近出的 Gemini 4 Ar
 - DeepSeek V4.1 Flash
 - ~~GPT-5.6-luna~~
 - GLM-5.3-Flash
-- Qwen3.8-Flash
+- Gemini 4 Hydrogen
+- ~~Qwen3.8-Flash~~
 
 这一部分模型就主打一个便宜，一般的任务也都能用，在额度紧张时当作主力也问题不大。
 
@@ -86,7 +92,7 @@ DeepSeek V4.1 Flash 还不错，如果价格回到之前，那将是绝杀。
 
 体感方面 GLM-5.3-Flash 思考太慢了，Qwen3.8-Flash 可能是更好的选择？，**不过这个层级，还是谁便宜用谁**。
 
-其他的例如 gemini flash 系列、grok 系列，当作备用也非常不错，速度快，成本低。
+其他的例如 Gemini ~~flash 系列~~ Hydrogen、grok 系列，当作备用也非常不错，速度快，成本低。
 
 如果处理问题效果或者效率不理想，切换到上一层模型；对于复杂问题，即使智力低的模型最终通过 Loop 可以解决，总耗费的 token 可能比用高智力的模型还多，所以感觉不对就直接切模型，别犹豫。
 
@@ -111,6 +117,8 @@ ASR 可以直接用 Mimo 或者阿里的千问系列，Mimo 更便宜，10 块�
 目前来看，编程和通用 Agent 已经趋于整合一起，不再单独细分，只是界面的调整，内部逻辑区别不大，这也符合 AI 模型进化的趋势，因为通用 Agent 往往也要先掌握编程能力才做得成复杂任务。
 
 并且，当模型足够聪明，上下文足够多，Agent 的差异也不会太大了。
+
+Agent = Model + Harness
 
 ### 好用的工具
 
@@ -139,12 +147,23 @@ CLI：Grok Build、Codex CLI、Claude Code CLI
 - Cherry Studio
 - Cindy
 - Alma
+- maka
 - Orca
 - AionUi
 - [PiDeck](https://github.com/ayuayue/PiDeck)
 - [Waku](https://github.com/egoist/waku)
 
+个人助理 bot 方向：
+
+- Hermes Agent
+- Open Claw
+- OpenMausBot
+- dsh-bot
+- OpenBot / OpenBot.run
+
 安卓推荐：Kelivo
+
+---
 
 其他~~可以考虑~~的：
 

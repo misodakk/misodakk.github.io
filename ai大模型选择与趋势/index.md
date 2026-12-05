@@ -32,8 +32,17 @@ https://frontierharness.org/live/
 ## 更新记录
 
 {{< timeline >}}
+{{< timeline-item date="2026-12-05" >}}
+新增模型 **MiniMax-M4**、**Gemini 4 Neon**、GLM-5.4（相比 5.3 微微进步，体感不明显）。
+{{< /timeline-item >}}
+{{< timeline-item date="2026-11-15" >}}
+新增模型 Gemini 4 Carbon、Gemini 4 Hydrogen。
+{{< /timeline-item >}}
+{{< timeline-item date="2026-11-07" >}}
+新增主力模型 **Gemini 4 Argon**、Kimi-K3.1 Pro。
+{{< /timeline-item >}}
 {{< timeline-item date="2026-10-11" >}}
-基于当前的风向，降低对 **OAI** 的评价。
+基于当前的风向，降低对 **OAI** Agent 及模型的评价。
 {{< /timeline-item >}}
 {{< timeline-item date="2026-09-25" >}}
 新增 **GPT-6 Sol**、**Opus 5.5**。
@@ -41,19 +50,14 @@ https://frontierharness.org/live/
 {{< timeline-item date="2026-09-13" >}}
 新增 **Fable 5.1**、**GPT-6 Astra**、**Gemini 3.8 Flash**、**GLM-5.3-Flash**、**DeepSeek V4.1 Flash**。
 {{< /timeline-item >}}
-{{< timeline-item date="2026-11-07" >}}
-新增主力模型 **Gemini 4 Argon**、Kimi-K3.1 Pro。
-{{< /timeline-item >}}
-{{< timeline-item date="2026-11-15" >}}
-新增模型 Gemini 4 Carbon、Gemini 4 Hydrogen。
-{{< /timeline-item >}}
 {{< /timeline >}}
 
 ## 天花板
 
 来解决复杂问题和长任务编排，**不在意价格的请作为主力使用**，如：
 
-- ~~GPT-6 Astra~~
+- GPT-6 Astra 系列
+- Gemini 4 Carbon（特定场景）
 - **Claude Fable 5 系列**
 
 根据 Pi 发布的研究，现在模型和 Harness 的绑定越来越深，也就是你用 GPT 的模型，那么只有搭配官方的 Codex 才能达到最佳效果；A\ 也是一样的道理，使用其他的 Harness 在工具调用等方面会出现幻觉，可能和训练方向有关。
@@ -64,17 +68,16 @@ GPT-6 系列评价很差，基本被 Opus 5.5 按着打；目前也就 GPT-6 Ast
 
 能处理绝大部分的问题，如果**对价格不是非常敏感，可以日常主力使用**，如：
 
-- ~~GPT-5.6 Terra / Sol~~ / **GPT-6.1 Sol**
-- **GLM-5.3**
-- **Kimi-K3.1 Pro**
-- **Gemini 4 Argon**
+- ~~GPT-5.6 Terra / Sol~~ / **GPT-6.2 Sol**
+- **Gemini 4 Neon**
 - **Claude Opus 5.5 （很强）**
+- **MiniMax-M4**
+- **Kimi-K3.1 Pro**
+- **GLM-5.4**
 
-阿里的 qwen3.8-max 体感也不错，和 5.3 搭配使用效果更好，但是价格太贵。
+得益于模型的越来越聪明（起码是编程方向），普通的模型搭配任意的 Harness 就可以处理大部分的任务，如果不是特别复杂的任务，到这一层基本都能处理，一般任务都没必要用这一层。
 
-得益于模型的越来越聪明（起码是编程方向），普通的模型搭配任意的 Harness 就可以处理大部分的任务，如果不是特别复杂的任务，到这一层基本都能处理。
-
-K3.1 能力其实挺不错的，可惜价格不美丽。最近出的 Gemini 4 Argon 旗舰也非常不错，还有 Carbon 在某些安全场景下（Cybersecurity）可能更有用。
+MiniMax-M4 能力有非常大的进步，在前端和 3D 能力有大奇迹，和 Opus 5.5 同级别，第一梯队。**Gemini 4 Neon 已经接替了 Argon 的主力位置**，还有 Carbon 在某些安全场景下（Cybersecurity）可能更有用。
 
 ## 编程性价比
 
@@ -136,7 +139,7 @@ CLI：Grok Build、Codex CLI、Claude Code CLI
 
 国产：WorkBuddy、Qoder
 
-> WorkBuddy 和 Qoder 都在送积分，能免费薅才是最香的！
+> WorkBuddy ~~和 Qoder~~ 都在送积分，能免费薅才是最香的！
 >
 > WorkBuddy 办公方向可能强一些，Qoder 的 UI 很舒服。
 >
